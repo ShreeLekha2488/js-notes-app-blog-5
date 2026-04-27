@@ -1,0 +1,138 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f5f5;
+}
+
+/* TOP IMAGE + GRADIENT */
+.bg {
+  height: 260px;
+  background: linear-gradient(rgba(123,47,247,0.8), rgba(0,198,255,0.8)),
+              url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+  background-size: cover;
+  background-position: center;
+}
+
+/* MAIN */
+.container {
+  width: 420px;
+  margin: -160px auto 0;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  letter-spacing: 10px;
+}
+
+/* INPUT */
+.input-box {
+  margin-top: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.input-box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+}
+
+/* TODO CARD */
+.todo-box {
+  margin-top: 20px;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* LIST */
+li {
+  list-style: none;
+  padding: 14px 18px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* LEFT */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* CUSTOM CHECKBOX */
+.check {
+  width: 18px;
+  height: 18px;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+}
+
+/* COMPLETED */
+.completed .check {
+  background: linear-gradient(135deg, #57ddff, #c058f3);
+  border: none;
+}
+
+.completed .check::after {
+  content: "✓";
+  color: white;
+  font-size: 12px;
+  position: absolute;
+  top: 0;
+  left: 4px;
+}
+
+.completed span {
+  text-decoration: line-through;
+  color: #bbb;
+}
+
+/* DELETE */
+.delete {
+  color: #aaa;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 18px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* FILTER */
+.filters span {
+  margin: 0 6px;
+  cursor: pointer;
+}
+
+.filters .active {
+  color: #3a7bfd;
+  font-weight: bold;
+}
+
+/* DRAG TEXT */
+.drag {
+  text-align: center;
+  margin-top: 20px;
+  color: #aaa;
+  font-size: 12px;
+}
